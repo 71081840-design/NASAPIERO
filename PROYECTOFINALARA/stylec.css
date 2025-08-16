@@ -1,0 +1,184 @@
+/* GENERAL */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: url('imagenes/espacio-contacto.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: #eee;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  background: rgba(0, 0, 0, 0.85);
+  padding: 20px;
+  text-align: center;
+  border-bottom: 2px solid #00d9ff;
+  box-shadow: 0 0 15px #00d9ff;
+}
+header h1 {
+  color: #00d9ff;
+  margin: 0;
+  font-size: 2.2rem;
+  text-shadow: 0 0 15px #00d9ff;
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+nav a:hover,
+.activo {
+  color: #00d9ff;
+  text-shadow: 0 0 15px #00d9ff;
+}
+
+/* INTRO */
+.intro-contacto {
+  text-align: center;
+  padding: 30px;
+  background: rgba(0, 0, 0, 0.6);
+  margin: 20px auto;
+  border-radius: 12px;
+  max-width: 900px;
+  font-size: 1.2rem;
+  box-shadow: 0 0 20px rgba(0,217,255,0.5);
+}
+
+/* INFO DE CONTACTO */
+.info-contacto {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin: 20px;
+}
+.card {
+  background: rgba(0, 0, 0, 0.8);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0,217,255,0.5);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px #00d9ff;
+}
+.card h3 {
+  color: #00d9ff;
+  margin-bottom: 10px;
+}
+
+/* FORMULARIO */
+.formulario {
+  margin: 40px auto;
+  padding: 25px;
+  background: rgba(0,0,0,0.8);
+  border-radius: 12px;
+  box-shadow: 0 0 20px #00d9ff;
+  max-width: 700px;
+}
+.formulario h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #00d9ff;
+  text-shadow: 0 0 10px #00d9ff;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+input, textarea {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  background: #111;
+  color: #eee;
+  box-shadow: inset 0 0 8px #00d9ff;
+}
+textarea {
+  min-height: 120px;
+  resize: none;
+}
+button {
+  background: #00d9ff;
+  color: #000;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background: #fff;
+  color: #000;
+  box-shadow: 0 0 15px #00d9ff;
+}
+
+/* MAPA */
+.mapa {
+  margin: 40px;
+  text-align: center;
+}
+.mapa iframe {
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,217,255,0.6);
+}
+
+/* REDES SOCIALES */
+.redes {
+  margin: 40px auto;
+  padding: 25px;
+  background: rgba(0,0,0,0.8);
+  border-radius: 12px;
+  text-align: center;
+  max-width: 700px;
+  box-shadow: 0 0 20px rgba(0,217,255,0.6);
+}
+.redes h2 {
+  color: #00d9ff;
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px #00d9ff;
+}
+.redes ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+.redes a {
+  color: #00d9ff;
+  text-decoration: none;
+  font-size: 1.5rem;
+  transition: 0.3s;
+}
+.redes a:hover {
+  color: #fff;
+  text-shadow: 0 0 15px #00d9ff;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.95);
+  font-size: 0.9rem;
+  border-top: 2px solid #00d9ff;
+  color: #aaa;
+}
+footer p {
+  margin: 5px 0;
+}

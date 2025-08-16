@@ -1,0 +1,276 @@
+/* ====== ESTILOS GENERALES ====== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #0b0c10 url("imagenes/estrellas.jpg") repeat center center fixed;
+  background-size: cover;
+  color: #ffffff;
+  line-height: 1.6;
+}
+.integrantes {
+  text-align: center;
+  margin: 40px auto;
+}
+
+.cuadro-integrantes {
+  display: inline-block;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 20px 40px;
+  border-radius: 12px;
+  border: 2px solid #0ff;
+  box-shadow: 0 0 20px #0ff;
+}
+
+.cuadro-integrantes p {
+  margin: 10px 0;
+  color: #fff;
+  font-size: 1.2em;
+  text-shadow: 0 0 8px #0ff;
+}
+/* ====== ENCABEZADO ====== */
+header {
+  background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+  padding: 20px;
+  text-align: center;
+  border-bottom: 3px solid #66fcf1;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5em;
+  color: #66fcf1;
+  text-shadow: 0px 0px 15px #45a29e;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 0 0;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  background: #66fcf1;
+  color: #0b0c10;
+}
+
+/* ====== BANNER ====== */
+.banner {
+  position: relative;
+  text-align: center;
+  color: white;
+}
+
+.banner img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+}
+
+.banner-texto {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.6);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* ====== INTRODUCCIÓN ====== */
+.intro {
+  text-align: center;
+  margin: 40px 0;
+  background: rgba(20, 20, 40, 0.85);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0px 0px 20px rgba(102, 252, 241, 0.5);
+}
+
+.intro img {
+  margin-top: 15px;
+  border-radius: 50%;
+  box-shadow: 0px 0px 20px #66fcf1;
+}
+
+/* ====== NOTICIAS ====== */
+.noticias {
+  padding: 20px;
+}
+
+.tarjetas {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background: rgba(15, 25, 40, 0.85);
+  border-radius: 12px;
+  padding: 15px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0px 0px 15px rgba(69, 162, 158, 0.4);
+  transition: transform 0.3s ease;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  background: rgba(102, 252, 241, 0.1);
+}
+
+/* ====== CURIOSIDADES ====== */
+.curiosidades {
+  background: rgba(20, 20, 40, 0.85);
+  padding: 30px;
+  border-radius: 12px;
+  margin: 40px 0;
+}
+
+.columnas {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.columnas div {
+  width: 30%;
+  min-width: 200px;
+  background: rgba(255,255,255,0.05);
+  margin: 10px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(102, 252, 241, 0.3);
+}
+
+/* ====== TABLA ====== */
+.tabla-misiones {
+  margin: 40px 0;
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: rgba(15, 25, 40, 0.85);
+  box-shadow: 0px 0px 15px rgba(69, 162, 158, 0.4);
+}
+
+table th, table td {
+  padding: 12px;
+  border: 1px solid #66fcf1;
+}
+
+table th {
+  background: #203a43;
+  color: #66fcf1;
+}
+
+/* ====== VIDEO ====== */
+.video {
+  text-align: center;
+  margin: 40px 0;
+}
+
+iframe {
+  border: 3px solid #66fcf1;
+  border-radius: 10px;
+  box-shadow: 0px 0px 20px rgba(102, 252, 241, 0.5);
+}
+
+/* ====== FRASES ====== */
+.frases {
+  background: rgba(15, 20, 35, 0.85);
+  padding: 20px;
+  border-radius: 12px;
+  margin: 40px 0;
+  text-align: center;
+}
+
+blockquote {
+  font-style: italic;
+  margin: 15px auto;
+  width: 80%;
+  background: rgba(255,255,255,0.05);
+  padding: 10px;
+  border-left: 5px solid #66fcf1;
+}
+
+/* ====== FORMULARIO ====== */
+.formulario {
+  text-align: center;
+  margin: 40px 0;
+  background: rgba(20, 20, 40, 0.85);
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.formulario input, 
+.formulario button {
+  padding: 10px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1em;
+}
+
+.formulario input {
+  width: 250px;
+}
+
+.formulario button {
+  background: #66fcf1;
+  color: #0b0c10;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.formulario button:hover {
+  background: #45a29e;
+}
+
+/* ====== PIE DE PÁGINA ====== */
+footer {
+  background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+  text-align: center;
+  padding: 15px;
+  border-top: 3px solid #66fcf1;
+  margin-top: 30px;
+}
+
+footer a {
+  color: #66fcf1;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
